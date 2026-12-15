@@ -1,0 +1,49 @@
+# Three otherwise identical apps for scripts/footprint.sh: without keroseen,
+# with it, and with it and KeroseenDiagnostics. Not part of the SDK.
+name: Footprint
+options:
+  bundleIdPrefix: io.keroseen.footprint
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  Keroseen:
+    path: ../..
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+targets:
+  Baseline:
+    type: application
+    platform: iOS
+    sources: [Baseline]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.keroseen.footprint.baseline
+  WithKeroseen:
+    type: application
+    platform: iOS
+    sources: [WithKeroseen]
+    dependencies:
+      - package: Keroseen
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.keroseen.footprint.withkeroseen
+  WithDiagnostics:
+    type: application
+    platform: iOS
+    sources: [WithDiagnostics]
+    dependencies:
+      - package: Keroseen
+        product: Keroseen
+      - package: Keroseen
+        product: KeroseenDiagnostics
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.keroseen.footprint.withdiagnostics

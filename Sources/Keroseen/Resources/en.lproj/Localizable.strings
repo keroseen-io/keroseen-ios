@@ -1,0 +1,152 @@
+/* keroseen's in-app strings (English). Every string the reporter sees or
+   hears with VoiceOver is here. Keep keroseen and keroIQ lowercase. */
+
+/* Floating button */
+"button.report" = "Report a problem";
+"button.report.hint" = "Opens a form to send the app's team a screenshot and a note.";
+
+/* First-run tip */
+"tip.shake" = "Shake your phone to report a problem";
+"tip.button" = "Tap the button to report a problem";
+
+/* Report sheet */
+"sheet.title" = "Report a problem";
+"sheet.cancel" = "Cancel";
+"sheet.markup" = "Mark up";
+"sheet.markup.hint" = "Draw on the screenshot, or hide more of it.";
+"sheet.record" = "Record screen";
+"sheet.record.hint" = "Records this app while you show the problem. Private fields stay hidden.";
+"sheet.recording.attached" = "Recording · %@";
+"sheet.recording.remove" = "Remove recording";
+"sheet.masked" = "Grey blocks are hidden. Use Mark up to hide anything else.";
+"sheet.footer" = "Feedback by keroseen";
+"sheet.thumbnail" = "Screenshot of this screen. Grey blocks hide private fields.";
+"sheet.thumbnail.failed" = "The screen couldn't be captured safely, so the screenshot is a blank grey image.";
+"sheet.note.label" = "Note";
+"sheet.note.placeholder" = "What went wrong?";
+"sheet.talk" = "Talk instead";
+"sheet.talk.hint" = "Records a voice note. Asks to use the microphone the first time.";
+"sheet.voice.recording" = "Recording %@";
+"sheet.voice.stop" = "Stop";
+"sheet.voice.stop.label" = "Stop the voice note";
+"sheet.voice.saved" = "Voice note · %@";
+"sheet.voice.play" = "Play the voice note";
+"sheet.voice.pause" = "Pause the voice note";
+"sheet.voice.delete" = "Delete the voice note";
+"sheet.voice.denied" = "The microphone is off for this app, so type your note instead.";
+"sheet.review" = "Review and send";
+"sheet.review.hint.empty" = "Add a note or a voice note first.";
+"sheet.discard.title" = "Discard this report?";
+"sheet.discard.confirm" = "Discard";
+"sheet.discard.keep" = "Keep editing";
+
+/* Check and send */
+"review.title" = "Check and send";
+"review.back" = "Back";
+"review.intro" = "This is everything that will be sent. Switch off anything you'd rather not share.";
+"review.screenshot" = "Screenshot";
+"review.screenshot.markup" = "With your markup; grey blocks hidden";
+"review.screenshot.plain" = "Grey blocks hidden";
+"review.screenshot.off" = "Left out";
+"review.note" = "Note";
+"review.note.empty" = "No note";
+"review.voice" = "Voice note · %@";
+"review.voice.detail" = "Turned into text by AI after it's sent";
+"review.recording" = "Screen recording · %@";
+"review.recording.detail" = "Hidden fields masked in every frame";
+"review.device" = "Device and app";
+"review.device.off" = "Only the app version, iOS version and screen size";
+"review.trail" = "Screens and taps";
+"review.trail.detail" = "%1$@, %2$@, never what you typed";
+"review.network" = "Network calls";
+"review.network.detail" = "%@: addresses and timings only";
+"review.network.detail.bodies" = "%@: addresses, timings and some content";
+"review.logs" = "App logs";
+"review.logs.detail" = "%@ from the app";
+"review.disk" = "Free storage";
+"review.disk.unknown" = "Unknown";
+"review.identity" = "Sent as %@";
+"review.details" = "See everything that's sent";
+"review.send" = "Send report";
+"review.send.hint" = "Leave the note or the voice note in.";
+"review.sending" = "Sending…";
+"review.footer" = "Goes to %@'s team, with keroseen";
+"review.footer.unnamed" = "Goes to the app's team, with keroseen";
+"review.footer.keroiq" = "keroseen's AI (keroIQ) may read it to help the team.";
+
+/* What's sent (details) */
+"details.title" = "What's sent";
+"details.none" = "Nothing";
+"details.app" = "App";
+"details.device" = "Device";
+"details.screen" = "Screen";
+"details.reporter" = "Reporter";
+"details.anonymous" = "Anonymous";
+"details.request" = "Sent: %@";
+"details.response" = "Received: %@";
+"details.device.lowpower" = "Low Power Mode";
+"details.device.memory" = "%ld MB memory free";
+"details.device.storage" = "%ld MB storage free";
+/* The device profile: "Over the last minute, 13 readings:", then its ranges. */
+"details.profile" = "Over the last minute, %@:";
+"details.profile.memory" = "%1$ld–%2$ld MB memory free";
+"details.profile.heat" = "Heat: %1$@ to %2$@";
+"details.profile.heat.one" = "Heat: %@";
+/* iOS's thermal states */
+"thermal.nominal" = "nominal";
+"thermal.fair" = "fair";
+"thermal.serious" = "serious";
+"thermal.critical" = "critical";
+
+/* Banners */
+"banner.sent" = "Sent. Thank you";
+"banner.sent.detail" = "%@'s team has your report.";
+"banner.sent.detail.unnamed" = "The team has your report.";
+"banner.saved" = "Saved for later";
+"banner.saved.detail" = "It'll send when you're back online.";
+"banner.sending.detail" = "It'll finish sending in the background.";
+"banner.failed" = "Couldn't send this report";
+"banner.failed.limit" = "The team can't take more reports this month.";
+"banner.failed.storage" = "The team's keroseen storage is full.";
+"banner.failed.other" = "keroseen didn't accept it.";
+"report.voice.toolarge" = "A voice note was recorded, but it was too large to send.";
+"banner.screenshot" = "Report a problem with this screen?";
+"banner.screenshot.detail" = "Tap to send it to the team.";
+
+/* Mark up */
+"markup.title" = "Mark up";
+"markup.undo" = "Undo";
+"markup.done" = "Done";
+"markup.pen" = "Pen";
+"markup.marker" = "Marker";
+"markup.arrow" = "Arrow";
+"markup.box" = "Box";
+"markup.text" = "Text";
+"markup.hide" = "Hide";
+"markup.hide.hint" = "Drag over anything else you'd like hidden. It's covered for good.";
+"markup.colour" = "Colour";
+"markup.colour.value" = "Colour: %@";
+"markup.colour.red" = "Red";
+"markup.colour.orange" = "Orange";
+"markup.colour.yellow" = "Yellow";
+"markup.colour.green" = "Green";
+"markup.colour.blue" = "Blue";
+"markup.colour.black" = "Black";
+"markup.colour.white" = "White";
+"markup.canvas" = "Screenshot to draw on";
+"markup.canvas.hint" = "Drag to draw with the selected tool.";
+"markup.text.title" = "Add text";
+"markup.text.add" = "Add";
+"markup.text.cancel" = "Cancel";
+
+/* Screen recording */
+"recording.time" = "Recording %@";
+"recording.stop" = "Stop";
+"recording.stop.label" = "Stop recording";
+"recording.started" = "Recording started. Use the app as usual, then tap Stop.";
+"recording.stopped" = "Recording stopped.";
+"recording.failed" = "The recording couldn't be made.";
+"consent.title" = "Record your screen?";
+"consent.message" = "keroseen records this app only, a few frames a second, for up to %@. Private fields stay grey in every frame, and no sound is recorded. A bar at the top shows while it records.";
+"consent.start" = "Start recording";
+"consent.cancel" = "Not now";

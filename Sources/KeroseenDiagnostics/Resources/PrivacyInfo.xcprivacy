@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  KeroseenDiagnostics' privacy manifest, separate from core's so an app that
+  doesn't add the library declares nothing new. Unlike core, it collects
+  without anyone choosing to send a report: once the app adds it, the project
+  turns it on, and the app allows it (setCollectionAllowed). It never tracks,
+  and contacts no domain but the app's keroseen API.
+  It collects crash and hang reports (Apple's, from MetricKit) and handled
+  errors (KeroseenDiagnostics.record). The README's "Crash reports and
+  handled errors" section explains each entry;
+  scripts/check-privacy-manifest.py holds it to the code.
+-->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<!-- No required-reason API: the library keeps its marks for MetricKit's reports in a file of its own (the README's
+	     "Crash reports and handled errors"). -->
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array>
+		<dict>
+			<!-- Handled errors: the error's domain, code and scrubbed description, the app's context string, the screen the
+			     app named, the call stack as binary UUIDs and offsets, and the app's version and build, channel, device model
+			     and iOS version. Linked: a description or context can hold personal data, which scrubbing doesn't always catch. -->
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeOtherDiagnosticData</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<true/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+		<dict>
+			<!-- Crash reports (MetricKit): the call stacks as binary UUIDs and offsets, the exception's type, code and signal,
+			     the termination reason and memory region, an uncaught Objective-C exception's name, class and format string
+			     (its composed message only if the project turns that on), and the build and device the report names. Not
+			     linked: no identifier, and nothing the person typed (with composed messages on, see PRIVACY-LABELS.md). -->
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeCrashData</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+		<dict>
+			<!-- Hang reports (MetricKit): the hang's duration, the main thread's sampled stack, and the build and device. Not
+			     linked: no identifier. -->
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypePerformanceData</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

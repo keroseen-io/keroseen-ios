@@ -1,0 +1,41 @@
+# Unit tests, the app-hosted tests and the UI tests against the mock API on
+# the newest Xcode the runner has, on a simulator it picks; the coverage floor
+# over all three (TESTING.md); then the footprint budgets (the script builds
+# its with-and-without apps from xcodegen specs).
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick Xcode and a simulator
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode*.app | sort -V | tail -1)"
+          xcodebuild -version
+          SIM=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for r in sorted(d, reverse=True) if 'iOS' in r for x in d[r] if x['name'].startswith('iPhone')))")
+          echo "SIM=$SIM" >> "$GITHUB_ENV"
+      - name: Privacy manifests match the code (core's and KeroseenDiagnostics')
+        run: scripts/check-privacy-manifest.py
+      # Keroseen-Package: core's and KeroseenDiagnostics' tests (with two library
+      # products, the package's own scheme is the one with a test action).
+      - name: Package unit tests
+        run: xcodebuild test -scheme Keroseen-Package -destination "id=$SIM"
+      - name: Unit tests and app-hosted tests
+        run: xcodebuild test -project Example/KeroseenExample.xcodeproj -scheme KeroseenExample -destination "id=$SIM" -enableCodeCoverage YES -resultBundlePath "$RUNNER_TEMP/hosted.xcresult"
+      - name: UI tests against the mock API
+        run: DESTINATION="id=$SIM" RESULT_BUNDLE="$RUNNER_TEMP/ui.xcresult" scripts/e2e.sh
+      # The SDK's lines (core's and KeroseenDiagnostics') covered by the two runs
+      # together (Xcode 26.3): 94.92% when main set it, and clean runs vary
+      # with timing by about a quarter of a point (TESTING.md). Raise it as
+      # coverage rises; don't lower it to land a change.
+      - name: Coverage floor
+        run: scripts/coverage.py --min 94.8 "$RUNNER_TEMP/hosted.xcresult" "$RUNNER_TEMP/ui.xcresult"
+      - name: Install xcodegen (the footprint script generates its two apps)
+        run: brew install xcodegen
+      - name: Footprint and launch budgets
+        run: DESTINATION="id=$SIM" scripts/footprint.sh --launch

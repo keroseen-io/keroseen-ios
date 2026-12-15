@@ -1,0 +1,1527 @@
+{
+ "items": [
+  {
+   "client_id": "f061622e-1190-53c8-acd0-22b680ef47a5",
+   "kind": "crash",
+   "app_context": {
+    "app_name": "MK Probe",
+    "app_version": "1.0",
+    "app_build": "1",
+    "channel": "debug",
+    "device_model": "iPhone17,1",
+    "os_name": "iOS",
+    "os_version": "26.6.2",
+    "sdk_version": "1.1.0"
+   },
+   "images": {
+    "1539faa7-31da-3c41-b14a-a9691063824d": "libswiftCore.dylib",
+    "229b9090-251a-38e3-998f-b2d5ac07e9e4": "MetricKitProbe",
+    "17adc54e-93ab-3f13-b469-e3f53181fc4d": "SwiftUI",
+    "82a21ce4-4e43-38fb-9862-f0be7b909df1": "SwiftUICore",
+    "0d94422f-fe7c-302e-b896-3bc5873c0cfc": "UIKitCore",
+    "f39552ef-b52c-38d1-9290-6b3a7565b05b": "Gestures",
+    "26fab814-4c8f-3a06-b45e-cba271020dc4": "UpdateCycle",
+    "101eb2f1-1915-34a0-8bc9-631d03753b84": "CoreFoundation",
+    "411165e2-ee8e-380e-b254-9977273971e3": "GraphicsServices",
+    "0f8d35b6-556f-3e34-8eaa-80ab54047dc5": "dyld",
+    "18665b3f-6d51-33ab-b9e9-63062200ec42": "libsystem_kernel.dylib",
+    "73841aa3-bfdd-322d-8dc2-e5185a14dee1": "Foundation",
+    "34b44744-bc64-386e-ab90-eee86b23ac46": "libsystem_pthread.dylib"
+   },
+   "app_images": [
+    "MetricKitProbe"
+   ],
+   "threads": [
+    {
+     "attributed": true,
+     "frames": [
+      {
+       "image": "1539faa7-31da-3c41-b14a-a9691063824d",
+       "offset": 2123896,
+       "address": 6494718072
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 22292,
+       "address": 4306556692
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 39872,
+       "address": 4306574272
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 39704,
+       "address": 4306574104
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 9738268,
+       "address": 6707415068
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15846876,
+       "address": 6713523676
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15662220,
+       "address": 6713339020
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 4330092,
+       "address": 6702006892
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8398708,
+       "address": 6706075508
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8422724,
+       "address": 6706099524
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 5846608,
+       "address": 6703523408
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 65620,
+       "address": 6717505620
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 63060,
+       "address": 6717503060
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 509728,
+       "address": 6717949728
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10253564,
+       "address": 6707930364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10286472,
+       "address": 6707963272
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 3613676,
+       "address": 6646457324
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7993156,
+       "address": 6650836804
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7991860,
+       "address": 6650835508
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 983776,
+       "address": 6643827424
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008172,
+       "address": 6643851820
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 54308,
+       "address": 6740055076
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 100852,
+       "address": 6740101620
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008916,
+       "address": 6643852564
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 911760,
+       "address": 6643755408
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 993896,
+       "address": 6643837544
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 914560,
+       "address": 6643758208
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1017272,
+       "address": 6643860920
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 926088,
+       "address": 6643769736
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1029844,
+       "address": 6643873492
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1018976,
+       "address": 6643862624
+      },
+      {
+       "image": "26fab814-4c8f-3a06-b45e-cba271020dc4",
+       "offset": 5484,
+       "address": 11207681388
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 139736,
+       "address": 6546248152
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411732,
+       "address": 6546520148
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411516,
+       "address": 6546519932
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 194276,
+       "address": 6546302692
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "411165e2-ee8e-380e-b254-9977273971e3",
+       "offset": 5272,
+       "address": 9331135640
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1185392,
+       "address": 6644029040
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 573784,
+       "address": 6643417432
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 198000,
+       "address": 6697874800
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 184564,
+       "address": 6697861364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 183368,
+       "address": 6697860168
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 28192,
+       "address": 4306562592
+      },
+      {
+       "image": "0f8d35b6-556f-3e34-8eaa-80ab54047dc5",
+       "offset": 19484,
+       "address": 6491823132
+      }
+     ]
+    },
+    {
+     "attributed": false,
+     "frames": [
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 3284,
+       "address": 9492749524
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 17164,
+       "address": 9492763404
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16940,
+       "address": 9492763180
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16504,
+       "address": 9492762744
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 414580,
+       "address": 6546522996
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 193296,
+       "address": 6546301712
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 44272,
+       "address": 6498512112
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 43992,
+       "address": 6498511832
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 945836,
+       "address": 6643789484
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 583956,
+       "address": 6499051796
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 17464,
+       "address": 8150099000
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 2252,
+       "address": 8150083788
+      }
+     ]
+    }
+   ],
+   "exception": {
+    "type": 6,
+    "code": 1,
+    "signal": 5
+   }
+  },
+  {
+   "client_id": "d8c403e9-74c3-5c1b-9703-2bd06b3c0642",
+   "kind": "crash",
+   "app_context": {
+    "app_name": "MK Probe",
+    "app_version": "1.0",
+    "app_build": "1",
+    "channel": "debug",
+    "device_model": "iPhone17,1",
+    "os_name": "iOS",
+    "os_version": "26.6.2",
+    "sdk_version": "1.1.0"
+   },
+   "images": {
+    "229b9090-251a-38e3-998f-b2d5ac07e9e4": "MetricKitProbe",
+    "17adc54e-93ab-3f13-b469-e3f53181fc4d": "SwiftUI",
+    "82a21ce4-4e43-38fb-9862-f0be7b909df1": "SwiftUICore",
+    "0d94422f-fe7c-302e-b896-3bc5873c0cfc": "UIKitCore",
+    "f39552ef-b52c-38d1-9290-6b3a7565b05b": "Gestures",
+    "26fab814-4c8f-3a06-b45e-cba271020dc4": "UpdateCycle",
+    "101eb2f1-1915-34a0-8bc9-631d03753b84": "CoreFoundation",
+    "411165e2-ee8e-380e-b254-9977273971e3": "GraphicsServices",
+    "0f8d35b6-556f-3e34-8eaa-80ab54047dc5": "dyld",
+    "18665b3f-6d51-33ab-b9e9-63062200ec42": "libsystem_kernel.dylib",
+    "73841aa3-bfdd-322d-8dc2-e5185a14dee1": "Foundation",
+    "34b44744-bc64-386e-ab90-eee86b23ac46": "libsystem_pthread.dylib"
+   },
+   "app_images": [
+    "MetricKitProbe"
+   ],
+   "threads": [
+    {
+     "attributed": true,
+     "frames": [
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 22460,
+       "address": 4329166780
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 9738268,
+       "address": 6707415068
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15846876,
+       "address": 6713523676
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15662220,
+       "address": 6713339020
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 4330092,
+       "address": 6702006892
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8398708,
+       "address": 6706075508
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8422724,
+       "address": 6706099524
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 5846608,
+       "address": 6703523408
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 65620,
+       "address": 6717505620
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 63060,
+       "address": 6717503060
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 509728,
+       "address": 6717949728
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10253564,
+       "address": 6707930364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10286472,
+       "address": 6707963272
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 3613676,
+       "address": 6646457324
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7993156,
+       "address": 6650836804
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7991860,
+       "address": 6650835508
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 983776,
+       "address": 6643827424
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008172,
+       "address": 6643851820
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 54308,
+       "address": 6740055076
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 100852,
+       "address": 6740101620
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008916,
+       "address": 6643852564
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 911760,
+       "address": 6643755408
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 993896,
+       "address": 6643837544
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 914560,
+       "address": 6643758208
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1017272,
+       "address": 6643860920
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 926088,
+       "address": 6643769736
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1029844,
+       "address": 6643873492
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1018976,
+       "address": 6643862624
+      },
+      {
+       "image": "26fab814-4c8f-3a06-b45e-cba271020dc4",
+       "offset": 5484,
+       "address": 11207681388
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 139736,
+       "address": 6546248152
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411732,
+       "address": 6546520148
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411516,
+       "address": 6546519932
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 194276,
+       "address": 6546302692
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "411165e2-ee8e-380e-b254-9977273971e3",
+       "offset": 5272,
+       "address": 9331135640
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1185392,
+       "address": 6644029040
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 573784,
+       "address": 6643417432
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 198000,
+       "address": 6697874800
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 184564,
+       "address": 6697861364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 183368,
+       "address": 6697860168
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 28192,
+       "address": 4329172512
+      },
+      {
+       "image": "0f8d35b6-556f-3e34-8eaa-80ab54047dc5",
+       "offset": 19484,
+       "address": 6491823132
+      }
+     ]
+    },
+    {
+     "attributed": false,
+     "frames": [
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 3284,
+       "address": 9492749524
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 17164,
+       "address": 9492763404
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16940,
+       "address": 9492763180
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16504,
+       "address": 9492762744
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 414580,
+       "address": 6546522996
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 193296,
+       "address": 6546301712
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 44272,
+       "address": 6498512112
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 43992,
+       "address": 6498511832
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 945836,
+       "address": 6643789484
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 583956,
+       "address": 6499051796
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 17464,
+       "address": 8150099000
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 2252,
+       "address": 8150083788
+      }
+     ]
+    }
+   ],
+   "exception": {
+    "type": 6,
+    "code": 1,
+    "signal": 5
+   }
+  },
+  {
+   "client_id": "072f4fbb-eeea-5dad-84d2-f3a3ed180b6d",
+   "kind": "crash",
+   "app_context": {
+    "app_name": "MK Probe",
+    "app_version": "1.0",
+    "app_build": "1",
+    "channel": "debug",
+    "device_model": "iPhone17,1",
+    "os_name": "iOS",
+    "os_version": "26.6.2",
+    "sdk_version": "1.1.0"
+   },
+   "images": {
+    "1539faa7-31da-3c41-b14a-a9691063824d": "libswiftCore.dylib",
+    "229b9090-251a-38e3-998f-b2d5ac07e9e4": "MetricKitProbe",
+    "17adc54e-93ab-3f13-b469-e3f53181fc4d": "SwiftUI",
+    "82a21ce4-4e43-38fb-9862-f0be7b909df1": "SwiftUICore",
+    "0d94422f-fe7c-302e-b896-3bc5873c0cfc": "UIKitCore",
+    "f39552ef-b52c-38d1-9290-6b3a7565b05b": "Gestures",
+    "26fab814-4c8f-3a06-b45e-cba271020dc4": "UpdateCycle",
+    "101eb2f1-1915-34a0-8bc9-631d03753b84": "CoreFoundation",
+    "411165e2-ee8e-380e-b254-9977273971e3": "GraphicsServices",
+    "0f8d35b6-556f-3e34-8eaa-80ab54047dc5": "dyld",
+    "18665b3f-6d51-33ab-b9e9-63062200ec42": "libsystem_kernel.dylib",
+    "73841aa3-bfdd-322d-8dc2-e5185a14dee1": "Foundation",
+    "34b44744-bc64-386e-ab90-eee86b23ac46": "libsystem_pthread.dylib"
+   },
+   "app_images": [
+    "MetricKitProbe"
+   ],
+   "threads": [
+    {
+     "attributed": true,
+     "frames": [
+      {
+       "image": "1539faa7-31da-3c41-b14a-a9691063824d",
+       "offset": 51452,
+       "address": 6492645628
+      },
+      {
+       "image": "1539faa7-31da-3c41-b14a-a9691063824d",
+       "offset": 32824,
+       "address": 6492627000
+      },
+      {
+       "image": "1539faa7-31da-3c41-b14a-a9691063824d",
+       "offset": 35476,
+       "address": 6492629652
+      },
+      {
+       "image": "1539faa7-31da-3c41-b14a-a9691063824d",
+       "offset": 29264,
+       "address": 6492623440
+      },
+      {
+       "image": "1539faa7-31da-3c41-b14a-a9691063824d",
+       "offset": 34220,
+       "address": 6492628396
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 22524,
+       "address": 4365457404
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 39872,
+       "address": 4365474752
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 39752,
+       "address": 4365474632
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 9738268,
+       "address": 6707415068
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15846876,
+       "address": 6713523676
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15662220,
+       "address": 6713339020
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 4330092,
+       "address": 6702006892
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8398708,
+       "address": 6706075508
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8422724,
+       "address": 6706099524
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 5846608,
+       "address": 6703523408
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 65620,
+       "address": 6717505620
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 63060,
+       "address": 6717503060
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 509728,
+       "address": 6717949728
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10253564,
+       "address": 6707930364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10286472,
+       "address": 6707963272
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 3613676,
+       "address": 6646457324
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7993156,
+       "address": 6650836804
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7991860,
+       "address": 6650835508
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 983776,
+       "address": 6643827424
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008172,
+       "address": 6643851820
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 54308,
+       "address": 6740055076
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 100852,
+       "address": 6740101620
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008916,
+       "address": 6643852564
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 911760,
+       "address": 6643755408
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 993896,
+       "address": 6643837544
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 914560,
+       "address": 6643758208
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1017272,
+       "address": 6643860920
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 926088,
+       "address": 6643769736
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1029844,
+       "address": 6643873492
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1018976,
+       "address": 6643862624
+      },
+      {
+       "image": "26fab814-4c8f-3a06-b45e-cba271020dc4",
+       "offset": 5484,
+       "address": 11207681388
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 139736,
+       "address": 6546248152
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411732,
+       "address": 6546520148
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411516,
+       "address": 6546519932
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 194276,
+       "address": 6546302692
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "411165e2-ee8e-380e-b254-9977273971e3",
+       "offset": 5272,
+       "address": 9331135640
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1185392,
+       "address": 6644029040
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 573784,
+       "address": 6643417432
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 198000,
+       "address": 6697874800
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 184564,
+       "address": 6697861364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 183368,
+       "address": 6697860168
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 28192,
+       "address": 4365463072
+      },
+      {
+       "image": "0f8d35b6-556f-3e34-8eaa-80ab54047dc5",
+       "offset": 19484,
+       "address": 6491823132
+      }
+     ]
+    },
+    {
+     "attributed": false,
+     "frames": [
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 3284,
+       "address": 9492749524
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 17164,
+       "address": 9492763404
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16940,
+       "address": 9492763180
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16504,
+       "address": 9492762744
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 414580,
+       "address": 6546522996
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 193296,
+       "address": 6546301712
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 44272,
+       "address": 6498512112
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 43992,
+       "address": 6498511832
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 945836,
+       "address": 6643789484
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 583956,
+       "address": 6499051796
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 17464,
+       "address": 8150099000
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 2252,
+       "address": 8150083788
+      }
+     ]
+    }
+   ],
+   "exception": {
+    "type": 1,
+    "code": 1,
+    "signal": 11,
+    "vm_region_info": "0xfffffffffffffff8 is not in any region.  \n      REGION TYPE                 START - END      [ VSIZE] PRT/MAX SHRMOD  REGION DETAIL\n      UNUSED SPACE AT START\n--->  \n      UNUSED SPACE AT END"
+   }
+  },
+  {
+   "client_id": "2e4a4019-61d8-5296-9f4c-2c8837f9fedd",
+   "kind": "crash",
+   "app_context": {
+    "app_name": "MK Probe",
+    "app_version": "1.0",
+    "app_build": "1",
+    "channel": "debug",
+    "device_model": "iPhone17,1",
+    "os_name": "iOS",
+    "os_version": "26.6.2",
+    "sdk_version": "1.1.0"
+   },
+   "images": {
+    "18665b3f-6d51-33ab-b9e9-63062200ec42": "libsystem_kernel.dylib",
+    "34b44744-bc64-386e-ab90-eee86b23ac46": "libsystem_pthread.dylib",
+    "ff429821-80de-3a68-99cb-0b2e707e8d48": "libsystem_c.dylib",
+    "4e297677-d014-3f99-9183-690b92b47fc3": "libc++abi.dylib",
+    "794fd256-8a8d-3c8d-91aa-aac27ef3512c": "libobjc.A.dylib",
+    "101eb2f1-1915-34a0-8bc9-631d03753b84": "CoreFoundation",
+    "229b9090-251a-38e3-998f-b2d5ac07e9e4": "MetricKitProbe",
+    "17adc54e-93ab-3f13-b469-e3f53181fc4d": "SwiftUI",
+    "82a21ce4-4e43-38fb-9862-f0be7b909df1": "SwiftUICore",
+    "0d94422f-fe7c-302e-b896-3bc5873c0cfc": "UIKitCore",
+    "f39552ef-b52c-38d1-9290-6b3a7565b05b": "Gestures",
+    "26fab814-4c8f-3a06-b45e-cba271020dc4": "UpdateCycle",
+    "411165e2-ee8e-380e-b254-9977273971e3": "GraphicsServices",
+    "0f8d35b6-556f-3e34-8eaa-80ab54047dc5": "dyld",
+    "73841aa3-bfdd-322d-8dc2-e5185a14dee1": "Foundation"
+   },
+   "app_images": [
+    "MetricKitProbe"
+   ],
+   "threads": [
+    {
+     "attributed": true,
+     "frames": [
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 45520,
+       "address": 9492791760
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 30684,
+       "address": 8150112220
+      },
+      {
+       "image": "ff429821-80de-3a68-99cb-0b2e707e8d48",
+       "offset": 487372,
+       "address": 6743191500
+      },
+      {
+       "image": "4e297677-d014-3f99-9183-690b92b47fc3",
+       "offset": 32724,
+       "address": 6492516308
+      },
+      {
+       "image": "4e297677-d014-3f99-9183-690b92b47fc3",
+       "offset": 39824,
+       "address": 6492523408
+      },
+      {
+       "image": "794fd256-8a8d-3c8d-91aa-aac27ef3512c",
+       "offset": 211048,
+       "address": 6491469928
+      },
+      {
+       "image": "4e297677-d014-3f99-9183-690b92b47fc3",
+       "offset": 82424,
+       "address": 6492566008
+      },
+      {
+       "image": "4e297677-d014-3f99-9183-690b92b47fc3",
+       "offset": 89624,
+       "address": 6492573208
+      },
+      {
+       "image": "4e297677-d014-3f99-9183-690b92b47fc3",
+       "offset": 9056,
+       "address": 6492492640
+      },
+      {
+       "image": "794fd256-8a8d-3c8d-91aa-aac27ef3512c",
+       "offset": 201612,
+       "address": 6491460492
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 1135152,
+       "address": 6547243568
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 22660,
+       "address": 4302575748
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 9738268,
+       "address": 6707415068
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15846876,
+       "address": 6713523676
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 15662220,
+       "address": 6713339020
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 4330092,
+       "address": 6702006892
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8398708,
+       "address": 6706075508
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 8422724,
+       "address": 6706099524
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 536840,
+       "address": 6698213640
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 5846608,
+       "address": 6703523408
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 65620,
+       "address": 6717505620
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 63060,
+       "address": 6717503060
+      },
+      {
+       "image": "82a21ce4-4e43-38fb-9862-f0be7b909df1",
+       "offset": 509728,
+       "address": 6717949728
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10253564,
+       "address": 6707930364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 10286472,
+       "address": 6707963272
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 3613676,
+       "address": 6646457324
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7993156,
+       "address": 6650836804
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 7991860,
+       "address": 6650835508
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 887984,
+       "address": 6643731632
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 983776,
+       "address": 6643827424
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008172,
+       "address": 6643851820
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 54308,
+       "address": 6740055076
+      },
+      {
+       "image": "f39552ef-b52c-38d1-9290-6b3a7565b05b",
+       "offset": 100852,
+       "address": 6740101620
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1008916,
+       "address": 6643852564
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 911760,
+       "address": 6643755408
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 993896,
+       "address": 6643837544
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 914560,
+       "address": 6643758208
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1017272,
+       "address": 6643860920
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 926088,
+       "address": 6643769736
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1029844,
+       "address": 6643873492
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1018976,
+       "address": 6643862624
+      },
+      {
+       "image": "26fab814-4c8f-3a06-b45e-cba271020dc4",
+       "offset": 5484,
+       "address": 11207681388
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 139736,
+       "address": 6546248152
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411732,
+       "address": 6546520148
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 411516,
+       "address": 6546519932
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 194276,
+       "address": 6546302692
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "411165e2-ee8e-380e-b254-9977273971e3",
+       "offset": 5272,
+       "address": 9331135640
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 1185392,
+       "address": 6644029040
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 573784,
+       "address": 6643417432
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 198000,
+       "address": 6697874800
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 184564,
+       "address": 6697861364
+      },
+      {
+       "image": "17adc54e-93ab-3f13-b469-e3f53181fc4d",
+       "offset": 183368,
+       "address": 6697860168
+      },
+      {
+       "image": "229b9090-251a-38e3-998f-b2d5ac07e9e4",
+       "offset": 28192,
+       "address": 4302581280
+      },
+      {
+       "image": "0f8d35b6-556f-3e34-8eaa-80ab54047dc5",
+       "offset": 19484,
+       "address": 6491823132
+      }
+     ]
+    },
+    {
+     "attributed": false,
+     "frames": [
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 3284,
+       "address": 9492749524
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 17164,
+       "address": 9492763404
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16940,
+       "address": 9492763180
+      },
+      {
+       "image": "18665b3f-6d51-33ab-b9e9-63062200ec42",
+       "offset": 16504,
+       "address": 9492762744
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 414580,
+       "address": 6546522996
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 193296,
+       "address": 6546301712
+      },
+      {
+       "image": "101eb2f1-1915-34a0-8bc9-631d03753b84",
+       "offset": 189772,
+       "address": 6546298188
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 44272,
+       "address": 6498512112
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 43992,
+       "address": 6498511832
+      },
+      {
+       "image": "0d94422f-fe7c-302e-b896-3bc5873c0cfc",
+       "offset": 945836,
+       "address": 6643789484
+      },
+      {
+       "image": "73841aa3-bfdd-322d-8dc2-e5185a14dee1",
+       "offset": 583956,
+       "address": 6499051796
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 17464,
+       "address": 8150099000
+      },
+      {
+       "image": "34b44744-bc64-386e-ab90-eee86b23ac46",
+       "offset": 2252,
+       "address": 8150083788
+      }
+     ]
+    }
+   ],
+   "exception": {
+    "type": 10,
+    "code": 0,
+    "signal": 6
+   }
+  }
+ ]
+}

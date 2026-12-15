@@ -1,0 +1,107 @@
+# The example app and the app-hosted pixel tests.
+# Regenerate the Xcode project with: xcodegen generate (from this folder).
+name: KeroseenExample
+options:
+  bundleIdPrefix: io.keroseen
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+packages:
+  Keroseen:
+    path: ..
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  KeroseenExample:
+    type: application
+    platform: iOS
+    sources:
+      - KeroseenExample
+    dependencies:
+      - package: Keroseen
+        product: Keroseen
+      - package: Keroseen
+        product: KeroseenDiagnostics
+    info:
+      path: KeroseenExample/Info.plist
+      properties:
+        CFBundleDisplayName: keroseen Example
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSMicrophoneUsageDescription: Record a voice note to go with a bug report.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.keroseen.example
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+  KeroseenHostedTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - KeroseenHostedTests
+    dependencies:
+      - target: KeroseenExample
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: io.keroseen.example.hostedtests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/KeroseenExample.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KeroseenExample"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  KeroseenUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - KeroseenUITests
+    dependencies:
+      - target: KeroseenExample
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: io.keroseen.example.uitests
+        TEST_TARGET_NAME: KeroseenExample
+schemes:
+  KeroseenExample:
+    build:
+      targets:
+        KeroseenExample: all
+        KeroseenHostedTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      targets:
+        - KeroseenHostedTests
+        - package: Keroseen/KeroseenTests
+        - package: Keroseen/KeroseenDiagnosticsTests
+  # The end-to-end flow against scripts/mock-api.py, and launch timing.
+  # Run with scripts/e2e.sh and scripts/footprint.sh.
+  KeroseenUITests:
+    build:
+      targets:
+        KeroseenExample: all
+        KeroseenUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - KeroseenUITests
+        # Named, and skipped, only so the UI tests' coverage report includes
+        # the package's files: xccov leaves out code from targets a scheme
+        # doesn't name (scripts/coverage.py).
+        - package: Keroseen/KeroseenTests
+          skipped: true
+        - package: Keroseen/KeroseenDiagnosticsTests
+          skipped: true

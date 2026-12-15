@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		009CB35E7E249F687343A082 /* MarkupEditorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 511F82D3626E117154C271C2 /* MarkupEditorTests.swift */; };
+		0AC297FC0A7037A2F7845AC5 /* DiagnosticsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AFC5A941F07FCD2F3A1115 /* DiagnosticsUITests.swift */; };
+		13BDB26A3D306646A3235D2D /* ReportFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83DD0F2D2D54482EF4B1E37F /* ReportFlowUITests.swift */; };
+		2097DF0A9BC6F48B13B504F3 /* HostedSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E7081631F22D26854DA6AE /* HostedSupport.swift */; };
+		2961CA946837BF322D104736 /* PixelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26756AE819784B0516FB892F /* PixelTests.swift */; };
+		38089455B0D19AC92781612E /* Keroseen in Frameworks */ = {isa = PBXBuildFile; productRef = 7BFBB7DDC0D82E40C6703567 /* Keroseen */; };
+		3BC45BEC1694DE53458C5DBE /* PublicAPITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEDA5BC22AF3E2E8C481B6C5 /* PublicAPITests.swift */; };
+		3D8F5D774BF7986AB9C1FF77 /* EngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0497D9B7013DE54923AA33AB /* EngineTests.swift */; };
+		6578B022BF4C254847A137A3 /* FloatingButtonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3445F00D3F17D4367D9B9B53 /* FloatingButtonTests.swift */; };
+		861B766C9F1156F909C5591C /* NetworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20871E37BE93DE241022B4D0 /* NetworkView.swift */; };
+		87481669D48F0B1EF9252317 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9DA531F2951E19BC9097644 /* ContentView.swift */; };
+		879803EAFEF4D54C0198B57D /* ButtonStylesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F4CFD326E46B69197CC158B /* ButtonStylesUITests.swift */; };
+		9C9D98707B0DC2F7FF11277D /* PresenterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9786C94E911C8D28C34997D2 /* PresenterTests.swift */; };
+		A9F619D31136E18DE0A5FAF5 /* MicrophoneVoiceNoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6177775E76358B0F57EAF34F /* MicrophoneVoiceNoteTests.swift */; };
+		AA8281A7CBBDCD9FD63E81B1 /* ExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B912DDB31D654BFB8D024748 /* ExampleApp.swift */; };
+		AFA81ECBACA43E5DD8AC6C02 /* SheetUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C2B4F2BA2E823C6AFABC30 /* SheetUITests.swift */; };
+		B5270C12B1FB62A1E6B78F75 /* BindingEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6783156558B3ECDBC59F2EC5 /* BindingEngineTests.swift */; };
+		C5620896DE94CE9B14C0FC78 /* KeroseenDiagnostics in Frameworks */ = {isa = PBXBuildFile; productRef = 649832DD53F83F0C9D81848E /* KeroseenDiagnostics */; };
+		D09F057EC3C18CB1A170E4E0 /* Pixels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0AAB7184B419D9D86285CC /* Pixels.swift */; };
+		E025EFA235F58F5BF6740A66 /* RaceDaysView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E75A0505D9B5DA7793BAE533 /* RaceDaysView.swift */; };
+		E58B66929396B30C7FBD73B0 /* SignInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C04921C5232F5DCA494EB30 /* SignInViewController.swift */; };
+		F7E77FF2C08FC538892DC4FB /* OverlayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 441EDD541B4C6627CBCC4047 /* OverlayTests.swift */; };
+		FC19BA53ED10F6EAF01AA5CA /* DiagnosticsEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5F8242CBB368BCB865F7587 /* DiagnosticsEngineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0F5E294EE0B8814296C318B0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3318AEBFB10334CF1DC35C0D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C9EBECBD81771B23AB8A386;
+			remoteInfo = KeroseenExample;
+		};
+		AAC6BED4780FC5EB83BFD7BA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3318AEBFB10334CF1DC35C0D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C9EBECBD81771B23AB8A386;
+			remoteInfo = KeroseenExample;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0497D9B7013DE54923AA33AB /* EngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineTests.swift; sourceTree = "<group>"; };
+		20790A881C31324AC8B46B32 /* KeroseenExample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KeroseenExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20871E37BE93DE241022B4D0 /* NetworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkView.swift; sourceTree = "<group>"; };
+		26756AE819784B0516FB892F /* PixelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelTests.swift; sourceTree = "<group>"; };
+		2ECB2270DD4813408722B9FA /* KeroseenHostedTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KeroseenHostedTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F4CFD326E46B69197CC158B /* ButtonStylesUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonStylesUITests.swift; sourceTree = "<group>"; };
+		3445F00D3F17D4367D9B9B53 /* FloatingButtonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingButtonTests.swift; sourceTree = "<group>"; };
+		3C04921C5232F5DCA494EB30 /* SignInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInViewController.swift; sourceTree = "<group>"; };
+		441EDD541B4C6627CBCC4047 /* OverlayTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayTests.swift; sourceTree = "<group>"; };
+		511F82D3626E117154C271C2 /* MarkupEditorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkupEditorTests.swift; sourceTree = "<group>"; };
+		6177775E76358B0F57EAF34F /* MicrophoneVoiceNoteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneVoiceNoteTests.swift; sourceTree = "<group>"; };
+		6783156558B3ECDBC59F2EC5 /* BindingEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BindingEngineTests.swift; sourceTree = "<group>"; };
+		7D0AAB7184B419D9D86285CC /* Pixels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pixels.swift; sourceTree = "<group>"; };
+		83DD0F2D2D54482EF4B1E37F /* ReportFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportFlowUITests.swift; sourceTree = "<group>"; };
+		9786C94E911C8D28C34997D2 /* PresenterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresenterTests.swift; sourceTree = "<group>"; };
+		AEDA5BC22AF3E2E8C481B6C5 /* PublicAPITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicAPITests.swift; sourceTree = "<group>"; };
+		B5F8242CBB368BCB865F7587 /* DiagnosticsEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsEngineTests.swift; sourceTree = "<group>"; };
+		B912DDB31D654BFB8D024748 /* ExampleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleApp.swift; sourceTree = "<group>"; };
+		B9C2B4F2BA2E823C6AFABC30 /* SheetUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetUITests.swift; sourceTree = "<group>"; };
+		B9DA531F2951E19BC9097644 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D8E7081631F22D26854DA6AE /* HostedSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostedSupport.swift; sourceTree = "<group>"; };
+		DA5DE8FF6BB91AA30C8595BA /* report-button */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "report-button"; path = ..; sourceTree = SOURCE_ROOT; };
+		DE387FB1A42FC190074F9A20 /* KeroseenUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KeroseenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2AFC5A941F07FCD2F3A1115 /* DiagnosticsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsUITests.swift; sourceTree = "<group>"; };
+		E75A0505D9B5DA7793BAE533 /* RaceDaysView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceDaysView.swift; sourceTree = "<group>"; };
+		F3193DC9D53475226E80BA4F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2CA9D5B22C9593FDA0ECCC0D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38089455B0D19AC92781612E /* Keroseen in Frameworks */,
+				C5620896DE94CE9B14C0FC78 /* KeroseenDiagnostics in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		24A2C44FFDFD8BF047C681E3 /* KeroseenUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2F4CFD326E46B69197CC158B /* ButtonStylesUITests.swift */,
+				E2AFC5A941F07FCD2F3A1115 /* DiagnosticsUITests.swift */,
+				83DD0F2D2D54482EF4B1E37F /* ReportFlowUITests.swift */,
+				B9C2B4F2BA2E823C6AFABC30 /* SheetUITests.swift */,
+			);
+			path = KeroseenUITests;
+			sourceTree = "<group>";
+		};
+		3E2DC778F0AF26D0F1F17167 /* KeroseenExample */ = {
+			isa = PBXGroup;
+			children = (
+				B9DA531F2951E19BC9097644 /* ContentView.swift */,
+				B912DDB31D654BFB8D024748 /* ExampleApp.swift */,
+				F3193DC9D53475226E80BA4F /* Info.plist */,
+				20871E37BE93DE241022B4D0 /* NetworkView.swift */,
+				E75A0505D9B5DA7793BAE533 /* RaceDaysView.swift */,
+				3C04921C5232F5DCA494EB30 /* SignInViewController.swift */,
+			);
+			path = KeroseenExample;
+			sourceTree = "<group>";
+		};
+		4926EC6A18F1D9EF9085C08F /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DA5DE8FF6BB91AA30C8595BA /* report-button */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		663543020EDE50B12361651C /* KeroseenHostedTests */ = {
+			isa = PBXGroup;
+			children = (
+				6783156558B3ECDBC59F2EC5 /* BindingEngineTests.swift */,
+				B5F8242CBB368BCB865F7587 /* DiagnosticsEngineTests.swift */,
+				0497D9B7013DE54923AA33AB /* EngineTests.swift */,
+				3445F00D3F17D4367D9B9B53 /* FloatingButtonTests.swift */,
+				D8E7081631F22D26854DA6AE /* HostedSupport.swift */,
+				511F82D3626E117154C271C2 /* MarkupEditorTests.swift */,
+				6177775E76358B0F57EAF34F /* MicrophoneVoiceNoteTests.swift */,
+				441EDD541B4C6627CBCC4047 /* OverlayTests.swift */,
+				7D0AAB7184B419D9D86285CC /* Pixels.swift */,
+				26756AE819784B0516FB892F /* PixelTests.swift */,
+				9786C94E911C8D28C34997D2 /* PresenterTests.swift */,
+				AEDA5BC22AF3E2E8C481B6C5 /* PublicAPITests.swift */,
+			);
+			path = KeroseenHostedTests;
+			sourceTree = "<group>";
+		};
+		CE283458E9259CD96474C7D4 = {
+			isa = PBXGroup;
+			children = (
+				3E2DC778F0AF26D0F1F17167 /* KeroseenExample */,
+				663543020EDE50B12361651C /* KeroseenHostedTests */,
+				24A2C44FFDFD8BF047C681E3 /* KeroseenUITests */,
+				4926EC6A18F1D9EF9085C08F /* Packages */,
+				FB910DE0147434BC2A2264F7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FB910DE0147434BC2A2264F7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20790A881C31324AC8B46B32 /* KeroseenExample.app */,
+				2ECB2270DD4813408722B9FA /* KeroseenHostedTests.xctest */,
+				DE387FB1A42FC190074F9A20 /* KeroseenUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		52896B080A7AFCFC475CA453 /* KeroseenUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6467E1E91CD1E6067E2AD9B /* Build configuration list for PBXNativeTarget "KeroseenUITests" */;
+			buildPhases = (
+				63EE618A60A3AE3CE1C15A15 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				572DB1BAD2E3210D7581E2D6 /* PBXTargetDependency */,
+			);
+			name = KeroseenUITests;
+			packageProductDependencies = (
+			);
+			productName = KeroseenUITests;
+			productReference = DE387FB1A42FC190074F9A20 /* KeroseenUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8C9EBECBD81771B23AB8A386 /* KeroseenExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE721AD9930583B6E4A3B950 /* Build configuration list for PBXNativeTarget "KeroseenExample" */;
+			buildPhases = (
+				D76529CE2605D917584ACA78 /* Sources */,
+				2CA9D5B22C9593FDA0ECCC0D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeroseenExample;
+			packageProductDependencies = (
+				7BFBB7DDC0D82E40C6703567 /* Keroseen */,
+				649832DD53F83F0C9D81848E /* KeroseenDiagnostics */,
+			);
+			productName = KeroseenExample;
+			productReference = 20790A881C31324AC8B46B32 /* KeroseenExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E1ECD0E14F42B6D044D69B14 /* KeroseenHostedTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73E7973968019BDBFA7F65A7 /* Build configuration list for PBXNativeTarget "KeroseenHostedTests" */;
+			buildPhases = (
+				BF67AFD7221B10C7BF7F02FE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5834E1CDF722B355A9FE8550 /* PBXTargetDependency */,
+			);
+			name = KeroseenHostedTests;
+			packageProductDependencies = (
+			);
+			productName = KeroseenHostedTests;
+			productReference = 2ECB2270DD4813408722B9FA /* KeroseenHostedTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3318AEBFB10334CF1DC35C0D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					52896B080A7AFCFC475CA453 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8C9EBECBD81771B23AB8A386;
+					};
+					8C9EBECBD81771B23AB8A386 = {
+						ProvisioningStyle = Automatic;
+					};
+					E1ECD0E14F42B6D044D69B14 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3B5E7888DD92E383F85C2E95 /* Build configuration list for PBXProject "KeroseenExample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CE283458E9259CD96474C7D4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A67FF0FDA1E5E2333000EEB9 /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FB910DE0147434BC2A2264F7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C9EBECBD81771B23AB8A386 /* KeroseenExample */,
+				E1ECD0E14F42B6D044D69B14 /* KeroseenHostedTests */,
+				52896B080A7AFCFC475CA453 /* KeroseenUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		63EE618A60A3AE3CE1C15A15 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				879803EAFEF4D54C0198B57D /* ButtonStylesUITests.swift in Sources */,
+				0AC297FC0A7037A2F7845AC5 /* DiagnosticsUITests.swift in Sources */,
+				13BDB26A3D306646A3235D2D /* ReportFlowUITests.swift in Sources */,
+				AFA81ECBACA43E5DD8AC6C02 /* SheetUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF67AFD7221B10C7BF7F02FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5270C12B1FB62A1E6B78F75 /* BindingEngineTests.swift in Sources */,
+				FC19BA53ED10F6EAF01AA5CA /* DiagnosticsEngineTests.swift in Sources */,
+				3D8F5D774BF7986AB9C1FF77 /* EngineTests.swift in Sources */,
+				6578B022BF4C254847A137A3 /* FloatingButtonTests.swift in Sources */,
+				2097DF0A9BC6F48B13B504F3 /* HostedSupport.swift in Sources */,
+				009CB35E7E249F687343A082 /* MarkupEditorTests.swift in Sources */,
+				A9F619D31136E18DE0A5FAF5 /* MicrophoneVoiceNoteTests.swift in Sources */,
+				F7E77FF2C08FC538892DC4FB /* OverlayTests.swift in Sources */,
+				2961CA946837BF322D104736 /* PixelTests.swift in Sources */,
+				D09F057EC3C18CB1A170E4E0 /* Pixels.swift in Sources */,
+				9C9D98707B0DC2F7FF11277D /* PresenterTests.swift in Sources */,
+				3BC45BEC1694DE53458C5DBE /* PublicAPITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D76529CE2605D917584ACA78 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87481669D48F0B1EF9252317 /* ContentView.swift in Sources */,
+				AA8281A7CBBDCD9FD63E81B1 /* ExampleApp.swift in Sources */,
+				861B766C9F1156F909C5591C /* NetworkView.swift in Sources */,
+				E025EFA235F58F5BF6740A66 /* RaceDaysView.swift in Sources */,
+				E58B66929396B30C7FBD73B0 /* SignInViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		572DB1BAD2E3210D7581E2D6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C9EBECBD81771B23AB8A386 /* KeroseenExample */;
+			targetProxy = 0F5E294EE0B8814296C318B0 /* PBXContainerItemProxy */;
+		};
+		5834E1CDF722B355A9FE8550 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C9EBECBD81771B23AB8A386 /* KeroseenExample */;
+			targetProxy = AAC6BED4780FC5EB83BFD7BA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0736050E792427CEBAE1D51B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3362C54FCEBC26AF55056CBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = KeroseenExample/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.keroseen.example;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		62E2575720F70996CA5E51A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.keroseen.example.hostedtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KeroseenExample.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KeroseenExample";
+			};
+			name = Debug;
+		};
+		83C4C7D4ACE3C6752912855A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.keroseen.example.hostedtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KeroseenExample.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KeroseenExample";
+			};
+			name = Release;
+		};
+		840257F8169516A913E35EA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		99B6816C20C3F78B4DE6B29D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.keroseen.example.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = KeroseenExample;
+			};
+			name = Debug;
+		};
+		BF707504261B08F02A7BF285 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = KeroseenExample/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.keroseen.example;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E68F9C4A416B718E156DD7ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.keroseen.example.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = KeroseenExample;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B5E7888DD92E383F85C2E95 /* Build configuration list for PBXProject "KeroseenExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				840257F8169516A913E35EA4 /* Debug */,
+				0736050E792427CEBAE1D51B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		73E7973968019BDBFA7F65A7 /* Build configuration list for PBXNativeTarget "KeroseenHostedTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62E2575720F70996CA5E51A6 /* Debug */,
+				83C4C7D4ACE3C6752912855A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE721AD9930583B6E4A3B950 /* Build configuration list for PBXNativeTarget "KeroseenExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3362C54FCEBC26AF55056CBA /* Debug */,
+				BF707504261B08F02A7BF285 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E6467E1E91CD1E6067E2AD9B /* Build configuration list for PBXNativeTarget "KeroseenUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99B6816C20C3F78B4DE6B29D /* Debug */,
+				E68F9C4A416B718E156DD7ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A67FF0FDA1E5E2333000EEB9 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		649832DD53F83F0C9D81848E /* KeroseenDiagnostics */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeroseenDiagnostics;
+		};
+		7BFBB7DDC0D82E40C6703567 /* Keroseen */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Keroseen;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3318AEBFB10334CF1DC35C0D /* Project object */;
+}

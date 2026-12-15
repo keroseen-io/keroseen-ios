@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcresult
+xcuserdata/
+*.xcuserstate
+/build/
+Example/build/
+scripts/.footprint/
+scripts/footprint/Footprint.xcodeproj/

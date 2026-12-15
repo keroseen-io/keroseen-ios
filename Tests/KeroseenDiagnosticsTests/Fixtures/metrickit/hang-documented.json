@@ -1,0 +1,211 @@
+{
+  "timeStampEnd": "2026-11-02 11:40:00",
+  "timeStampBegin": "2026-11-02 11:40:00",
+  "hangDiagnostics": [
+    {
+      "version": "1.0.0",
+      "callStackTree": {
+        "callStacks": [
+          {
+            "threadAttributed": true,
+            "callStackRootFrames": [
+              {
+                "binaryUUID": "229B9090-251A-38E3-998F-B2D5AC07E9E4",
+                "offsetIntoBinaryTextSegment": 30144,
+                "sampleCount": 14,
+                "binaryName": "MetricKitProbe",
+                "address": 4306564544,
+                "subFrames": [
+                  {
+                    "binaryUUID": "229B9090-251A-38E3-998F-B2D5AC07E9E4",
+                    "offsetIntoBinaryTextSegment": 29880,
+                    "sampleCount": 14,
+                    "binaryName": "MetricKitProbe",
+                    "address": 4306564280,
+                    "subFrames": [
+                      {
+                        "binaryUUID": "17ADC54E-93AB-3F13-B469-E3F53181FC4D",
+                        "offsetIntoBinaryTextSegment": 9738268,
+                        "sampleCount": 14,
+                        "binaryName": "SwiftUI",
+                        "address": 6707415068,
+                        "subFrames": [
+                          {
+                            "binaryUUID": "0D94422F-FE7C-302E-B896-3BC5873C0CFC",
+                            "offsetIntoBinaryTextSegment": 2101924,
+                            "sampleCount": 14,
+                            "binaryName": "UIKitCore",
+                            "address": 6644945572,
+                            "subFrames": [
+                              {
+                                "binaryUUID": "101EB2F1-1915-34A0-8BC9-631D03753B84",
+                                "offsetIntoBinaryTextSegment": 541396,
+                                "sampleCount": 14,
+                                "binaryName": "CoreFoundation",
+                                "address": 6546649812,
+                                "subFrames": [
+                                  {
+                                    "binaryUUID": "411165E2-EE8E-380E-B254-9977273971E3",
+                                    "offsetIntoBinaryTextSegment": 9688,
+                                    "sampleCount": 14,
+                                    "binaryName": "GraphicsServices",
+                                    "address": 9331140056,
+                                    "subFrames": [
+                                      {
+                                        "binaryUUID": "0D94422F-FE7C-302E-B896-3BC5873C0CFC",
+                                        "offsetIntoBinaryTextSegment": 3768240,
+                                        "sampleCount": 14,
+                                        "binaryName": "UIKitCore",
+                                        "address": 6646611888,
+                                        "subFrames": [
+                                          {
+                                            "binaryUUID": "229B9090-251A-38E3-998F-B2D5AC07E9E4",
+                                            "offsetIntoBinaryTextSegment": 41220,
+                                            "sampleCount": 14,
+                                            "binaryName": "MetricKitProbe",
+                                            "address": 4306575620,
+                                            "subFrames": [
+                                              {
+                                                "binaryUUID": "0F8D35B6-556F-3E34-8EAA-80AB54047DC5",
+                                                "offsetIntoBinaryTextSegment": 19484,
+                                                "sampleCount": 14,
+                                                "binaryName": "dyld",
+                                                "address": 6491823132
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "binaryUUID": "18665B3F-6D51-33AB-B9E9-63062200EC42",
+                "offsetIntoBinaryTextSegment": 3504,
+                "sampleCount": 6,
+                "binaryName": "libsystem_kernel.dylib",
+                "address": 9492749744,
+                "subFrames": [
+                  {
+                    "binaryUUID": "229B9090-251A-38E3-998F-B2D5AC07E9E4",
+                    "offsetIntoBinaryTextSegment": 29880,
+                    "sampleCount": 6,
+                    "binaryName": "MetricKitProbe",
+                    "address": 4306564280,
+                    "subFrames": [
+                      {
+                        "binaryUUID": "17ADC54E-93AB-3F13-B469-E3F53181FC4D",
+                        "offsetIntoBinaryTextSegment": 9738268,
+                        "sampleCount": 6,
+                        "binaryName": "SwiftUI",
+                        "address": 6707415068,
+                        "subFrames": [
+                          {
+                            "binaryUUID": "0D94422F-FE7C-302E-B896-3BC5873C0CFC",
+                            "offsetIntoBinaryTextSegment": 2101924,
+                            "sampleCount": 6,
+                            "binaryName": "UIKitCore",
+                            "address": 6644945572,
+                            "subFrames": [
+                              {
+                                "binaryUUID": "101EB2F1-1915-34A0-8BC9-631D03753B84",
+                                "offsetIntoBinaryTextSegment": 541396,
+                                "sampleCount": 6,
+                                "binaryName": "CoreFoundation",
+                                "address": 6546649812,
+                                "subFrames": [
+                                  {
+                                    "binaryUUID": "411165E2-EE8E-380E-B254-9977273971E3",
+                                    "offsetIntoBinaryTextSegment": 9688,
+                                    "sampleCount": 6,
+                                    "binaryName": "GraphicsServices",
+                                    "address": 9331140056,
+                                    "subFrames": [
+                                      {
+                                        "binaryUUID": "0D94422F-FE7C-302E-B896-3BC5873C0CFC",
+                                        "offsetIntoBinaryTextSegment": 3768240,
+                                        "sampleCount": 6,
+                                        "binaryName": "UIKitCore",
+                                        "address": 6646611888,
+                                        "subFrames": [
+                                          {
+                                            "binaryUUID": "229B9090-251A-38E3-998F-B2D5AC07E9E4",
+                                            "offsetIntoBinaryTextSegment": 41220,
+                                            "sampleCount": 6,
+                                            "binaryName": "MetricKitProbe",
+                                            "address": 4306575620,
+                                            "subFrames": [
+                                              {
+                                                "binaryUUID": "0F8D35B6-556F-3E34-8EAA-80AB54047DC5",
+                                                "offsetIntoBinaryTextSegment": 19484,
+                                                "sampleCount": 6,
+                                                "binaryName": "dyld",
+                                                "address": 6491823132
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "threadAttributed": false,
+            "callStackRootFrames": [
+              {
+                "binaryUUID": "18665B3F-6D51-33AB-B9E9-63062200EC42",
+                "offsetIntoBinaryTextSegment": 6620,
+                "sampleCount": 20,
+                "binaryName": "libsystem_kernel.dylib",
+                "address": 9492752860,
+                "subFrames": [
+                  {
+                    "binaryUUID": "34B44744-BC64-386E-AB90-EEE86B23AC46",
+                    "offsetIntoBinaryTextSegment": 2252,
+                    "sampleCount": 20,
+                    "binaryName": "libsystem_pthread.dylib",
+                    "address": 8150083788
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "callStackPerThread": true
+      },
+      "diagnosticMetaData": {
+        "platformArchitecture": "arm64e",
+        "appBuildVersion": "1",
+        "isTestFlightApp": false,
+        "osVersion": "iPhone OS 26.6.2 (23G90)",
+        "bundleIdentifier": "io.keroseen.metrickitprobe",
+        "deviceType": "iPhone17,1",
+        "hangDuration": "20 sec",
+        "regionFormat": "AU",
+        "appVersion": "1.0",
+        "pid": 2528,
+        "lowPowerModeEnabled": false
+      }
+    }
+  ]
+}
